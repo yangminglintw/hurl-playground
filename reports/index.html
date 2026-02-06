@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Test Report</title>
+    <style>
+        body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.4;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h2 {
+    color: #ff0288;
+    font-size: 2.5rem;
+}
+
+.summary {
+    margin: 32px 0 32px 0;
+    font-size: 1.25rem;
+}
+
+a {
+    color: royalblue;
+}
+
+@media (prefers-color-scheme: dark) {
+    a {
+        color: #34a7ff;
+    }
+}
+
+.date {
+    margin-bottom: 20px;
+}
+
+td {
+    padding: 4px 8px 4px 0;
+}
+
+thead {
+    font-weight: bold;
+}
+
+.success, .success a {
+    color: green;
+}
+
+.failure, .failure a {
+    color: red;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #19191c;
+        color: #c2c2c2;
+    }
+}
+
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Report</h2>
+    <div class="summary">
+        <div class="date">Wed, 4 Feb 2026 20:30:27 +0800</div>
+        <div class="count">Executed: 11 (100%)</div>
+        <div class="count">Succeeded: 11 (100.0%)</div>
+        <div class="count">Failed: 0 (0.0%)</div>
+    </div>
+    <table>
+        <thead>
+        <td>File</td>
+        <td>Status</td>
+        <td>Start Time</td>
+        <td>Duration</td>
+        </thead>
+        <tbody>
+        <tr data-duration="126" data-status="success" data-filename="tests/basics/01-get.hurl" data-id="8b245591-c9ba-42d8-9296-53157b0c2363" data-timestamp="1770208223">
+    <td><a href="store/8b245591-c9ba-42d8-9296-53157b0c2363-source.html">tests/basics/01-get.hurl</a></td>
+    <td class="success"><a href="store/8b245591-c9ba-42d8-9296-53157b0c2363-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.126</td>
+</tr>
+<tr data-duration="103" data-status="success" data-filename="tests/basics/02-post.hurl" data-id="b69948d1-a6fa-4a2f-b303-32cbaf4f7856" data-timestamp="1770208223">
+    <td><a href="store/b69948d1-a6fa-4a2f-b303-32cbaf4f7856-source.html">tests/basics/02-post.hurl</a></td>
+    <td class="success"><a href="store/b69948d1-a6fa-4a2f-b303-32cbaf4f7856-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.103</td>
+</tr>
+<tr data-duration="163" data-status="success" data-filename="tests/basics/03-methods.hurl" data-id="80e54fdf-f8d7-4c2b-83ff-5aead5b7c0f9" data-timestamp="1770208223">
+    <td><a href="store/80e54fdf-f8d7-4c2b-83ff-5aead5b7c0f9-source.html">tests/basics/03-methods.hurl</a></td>
+    <td class="success"><a href="store/80e54fdf-f8d7-4c2b-83ff-5aead5b7c0f9-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.163</td>
+</tr>
+<tr data-duration="89" data-status="success" data-filename="tests/chaining/01-variables.hurl" data-id="dfab778e-2095-4a99-abbe-52eb9a12a05e" data-timestamp="1770208223">
+    <td><a href="store/dfab778e-2095-4a99-abbe-52eb9a12a05e-source.html">tests/chaining/01-variables.hurl</a></td>
+    <td class="success"><a href="store/dfab778e-2095-4a99-abbe-52eb9a12a05e-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.089</td>
+</tr>
+<tr data-duration="187" data-status="success" data-filename="tests/chaining/02-extraction.hurl" data-id="bf750245-ec12-4c29-b987-40f32bf2f94c" data-timestamp="1770208223">
+    <td><a href="store/bf750245-ec12-4c29-b987-40f32bf2f94c-source.html">tests/chaining/02-extraction.hurl</a></td>
+    <td class="success"><a href="store/bf750245-ec12-4c29-b987-40f32bf2f94c-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.187</td>
+</tr>
+<tr data-duration="3086" data-status="success" data-filename="tests/retry/01-retry-basic.hurl" data-id="654238b5-0b6a-4e0b-a6b6-511a4fd0ad6e" data-timestamp="1770208223">
+    <td><a href="store/654238b5-0b6a-4e0b-a6b6-511a4fd0ad6e-source.html">tests/retry/01-retry-basic.hurl</a></td>
+    <td class="success"><a href="store/654238b5-0b6a-4e0b-a6b6-511a4fd0ad6e-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>3.086</td>
+</tr>
+<tr data-duration="172" data-status="success" data-filename="tests/retry/02-retry-condition.hurl" data-id="4d4b1aa2-c1ed-4c84-918c-f8d9028517b7" data-timestamp="1770208223">
+    <td><a href="store/4d4b1aa2-c1ed-4c84-918c-f8d9028517b7-source.html">tests/retry/02-retry-condition.hurl</a></td>
+    <td class="success"><a href="store/4d4b1aa2-c1ed-4c84-918c-f8d9028517b7-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.172</td>
+</tr>
+<tr data-duration="136" data-status="success" data-filename="tests/auth/01-basic.hurl" data-id="313a938a-caa7-4740-8104-6abfe47067db" data-timestamp="1770208223">
+    <td><a href="store/313a938a-caa7-4740-8104-6abfe47067db-source.html">tests/auth/01-basic.hurl</a></td>
+    <td class="success"><a href="store/313a938a-caa7-4740-8104-6abfe47067db-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.136</td>
+</tr>
+<tr data-duration="185" data-status="success" data-filename="tests/auth/02-bearer.hurl" data-id="da943c3a-c34f-4e34-b696-baf291f9c248" data-timestamp="1770208223">
+    <td><a href="store/da943c3a-c34f-4e34-b696-baf291f9c248-source.html">tests/auth/02-bearer.hurl</a></td>
+    <td class="success"><a href="store/da943c3a-c34f-4e34-b696-baf291f9c248-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.185</td>
+</tr>
+<tr data-duration="218" data-status="success" data-filename="tests/advanced/01-assertions.hurl" data-id="e0e83c83-6049-4abf-9383-4b16a730521a" data-timestamp="1770208223">
+    <td><a href="store/e0e83c83-6049-4abf-9383-4b16a730521a-source.html">tests/advanced/01-assertions.hurl</a></td>
+    <td class="success"><a href="store/e0e83c83-6049-4abf-9383-4b16a730521a-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.218</td>
+</tr>
+<tr data-duration="203" data-status="success" data-filename="tests/advanced/02-filters.hurl" data-id="e0935daf-66ab-43c7-bcc4-993a20909da2" data-timestamp="1770208223">
+    <td><a href="store/e0935daf-66ab-43c7-bcc4-993a20909da2-source.html">tests/advanced/02-filters.hurl</a></td>
+    <td class="success"><a href="store/e0935daf-66ab-43c7-bcc4-993a20909da2-timeline.html">success</a></td>
+    <td>2026-02-04T12:30:23+08:00</td>
+    <td>0.203</td>
+</tr>
+
+        </tbody>
+    </table>
+</div>
+</body>
+</html>

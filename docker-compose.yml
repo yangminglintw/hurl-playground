@@ -1,0 +1,16 @@
+services:
+  # Hurl 測試執行器
+  hurl:
+    image: ghcr.io/orange-opensource/hurl:latest
+    volumes:
+      - ./tests:/tests
+      - ./reports:/reports
+    working_dir: /tests
+    profiles:
+      - test
+
+  # httpbin (本地版，避免網路依賴)
+  httpbin:
+    image: kennethreitz/httpbin
+    ports:
+      - "8080:80"
